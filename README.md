@@ -9,8 +9,6 @@ on-chain stuff, side projects, and small tools that don't need an api key.
 
 **tools**
 
-- [**shipcheck**](https://github.com/pedieth/shipcheck) — security check for supabase and firebase apps. [live](https://pedieth.github.io/shipcheck/)
-
 **stack:** javascript · solidity · evm
 
 [x.com/Pedi_eth](https://x.com/Pedi_eth)
