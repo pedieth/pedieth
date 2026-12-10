@@ -16,5 +16,5 @@ Contributions to Celo (buy-skill), Farcaster (Snapchain) and Teku.
 
 [x.com/Pedi_eth](https://x.com/Pedi_eth)
 
-**Open to remote Web3 roles** in product, developer relations and community.
+Available for remote work on onchain products.
 [LinkedIn](https://www.linkedin.com/in/pedi-eth) · [Telegram](https://t.me/pedi_eth)
