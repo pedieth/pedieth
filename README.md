@@ -1,5 +1,3 @@
-### Hi, I'm Pedi
-
 Full-stack developer building onchain apps, x402 payment agents and security tooling, mostly with TypeScript and Cloudflare Workers.
 
 #### Live projects
