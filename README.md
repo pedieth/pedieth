@@ -1,6 +1,21 @@
-I build onchain apps, x402 payment agents and security tools, mostly with TypeScript and Cloudflare Workers.
+### Hi, I'm Pedi
 
-- [Folio](https://github.com/pedieth/folio) - a reader for long-form writing on Farcaster, ranked by real reading time. [live](https://folio.pedieth.workers.dev/)
-- [x402 Weather Agent](https://github.com/pedieth/x402-weather-agent) - buys data and sells weather briefings per request over x402, live on Celo mainnet.
-- [Frontwarden](https://github.com/pedieth/frontwarden) - watches dapp frontends for DNS, registrar, TLS and script changes.
-- [Quantum Wrapped](https://github.com/pedieth/quantum-wrapped) - your on-chain year, and whether your address's public key is already exposed. [live](https://quantum-wrapped.pages.dev/)
+Full-stack developer building onchain apps, x402 payment agents and security tooling, mostly with TypeScript and Cloudflare Workers.
+
+#### Live projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **x402 Weather Agent** | An agent that buys forecast data and sells weather briefings per request over x402 on Celo mainnet, paying from an Altana smart wallet. Registered on ERC-8004, with paid MCP tools. | [live](https://x402-weather-agent.onrender.com) · [repo](https://github.com/pedieth/x402-weather-agent) |
+| **Folio** | A reading layer for long-form writing on Farcaster: finds the articles people actually read, ranks them by reading time and opens them in a clean reader. | [live](https://folio.pedieth.workers.dev) · [repo](https://github.com/pedieth/folio) |
+| **Frontwarden** | Security monitoring for dapp frontends: DNS, registrar, TLS and script changes, with Telegram alerts. | [live](https://frontwarden.pages.dev) · [repo](https://github.com/pedieth/frontwarden) |
+| **Quantum Wrapped** | Your on-chain year in slides, plus a check of whether a BTC or ETH address already has its public key exposed. | [live](https://quantum-wrapped.pages.dev) · [repo](https://github.com/pedieth/quantum-wrapped) |
+| **Kickoff Radar** | Live Polymarket football radar: big trades as they happen, with each wallet's football track record. | [live](https://kickoff-radar.pages.dev) · [repo](https://github.com/pedieth/kickoff-radar) |
+
+#### Stack
+
+TypeScript · JavaScript · Node.js · Cloudflare Workers, Pages, KV and D1 · x402 · Farcaster mini apps
+
+#### Contact
+
+X: [@pedi_eth](https://x.com/pedi_eth) · Telegram: [@pedi_eth](https://t.me/pedi_eth)
