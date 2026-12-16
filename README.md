@@ -5,6 +5,7 @@ Full-stack developer building onchain apps, x402 payment agents and security too
 | Project | What it is | Links |
 |---|---|---|
 | **Stylus Guardian** | Public expiry watch for Arbitrum Stylus programs: finds programs that went offline after the Stylus v3 upgrade, shows expiry countdowns, and lets anyone pay the keepalive fee from the page. | [live](https://pedieth.github.io/stylus-guardian/public/) · [repo](https://github.com/pedieth/stylus-guardian) |
+| **Subnet Preflight** | Pre-launch testing for Bittensor subnets: simulates incentives, stress-tests whales, dead miners and copycats, and gates pull requests in CI. On GitHub Marketplace. | [live](https://pedieth.github.io/subnet-preflight/) · [repo](https://github.com/pedieth/subnet-preflight) |
 | **x402 Weather Agent** | An agent that buys forecast data and sells weather briefings per request over x402 on Base and Celo, paying from an Altana smart wallet. Registered on ERC-8004, with paid MCP tools. | [live](https://x402-weather-agent.onrender.com) · [repo](https://github.com/pedieth/x402-weather-agent) |
 | **Rain Tomorrow for MiniPay** | A MiniPay mini app that answers one question: will it rain tomorrow? First answer free, then $0.01 USDT per question, paid to the x402 Weather Agent. | [live](https://weather-minipay.pages.dev) · [repo](https://github.com/pedieth/weather-minipay) |
 | **Weather Agent MCP** | MCP server for the x402 Weather Agent: paid weather and market tools for Claude and Cursor, settled per call on Celo. | [repo](https://github.com/pedieth/weather-agent-mcp) |
